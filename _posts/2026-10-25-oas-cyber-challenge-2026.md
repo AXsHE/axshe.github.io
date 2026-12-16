@@ -1,5 +1,6 @@
 ---
 title: "Competing Solo in the OAS Cyber Challenge México 2026"
+description: "Competing alone against teams in a 24-hour CTF: setup, strategy, hints and what I learned going from 6 to 9 solved challenges."
 date: 2026-10-25 09:00:00 -0700
 categories: [CTF, OAS Cyber Challenge 2026]
 tags: [ctf, oas, oea, hackrocks, experience]

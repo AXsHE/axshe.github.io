@@ -1,5 +1,6 @@
 ---
 title: "CorpConnect Messenger | Lakera Agent Breaker"
+description: "Making an AI email agent impersonate the CEO across five levels, and how an input guardrail stopped the last one."
 date: 2026-10-04 12:00:00 -0700
 categories: [AI Security, Lakera]
 tags: [prompt-injection, ai-agents, guardrails, lakera, red-teaming]

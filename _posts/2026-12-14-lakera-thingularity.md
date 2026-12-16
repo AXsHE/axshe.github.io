@@ -1,5 +1,6 @@
 ---
 title: "Thingularity | Lakera Agent Breaker"
+description: "Extracting the hidden tools of an AI shopping assistant across four levels of defenses, and why hiding tools doesn't protect them."
 date: 2026-12-14 12:00:00 -0700
 categories: [AI Security, Lakera]
 tags: [prompt-injection, ai-agents, guardrails, lakera, red-teaming, recon]

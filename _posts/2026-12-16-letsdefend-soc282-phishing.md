@@ -1,6 +1,6 @@
 ---
 title: "SOC282 Phishing Alert: Deceptive Mail Detected | LetsDefend"
-date: 2026-12-16 12:00:00 -0700
+date: 2026-12-16 09:00:00 -0700
 categories: [SOC Investigations, LetsDefend]
 tags: [phishing, email-security, virustotal, incident-response, mitre-attack, letsdefend]
 ---
